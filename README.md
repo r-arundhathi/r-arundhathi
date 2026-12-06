@@ -14,7 +14,7 @@
 
 <td width="65%" align="left">
 
-# ARUNDHATHI R
+# ARUNDHATHI
 
 ### ☁️ ASPIRING DEVOPS & CLOUD ENGINEER FROM INDIA 🌏
 
@@ -26,7 +26,7 @@ Feel free to reach out for any inquiries, collaborations, or discussions.
 
 <br>
 
-**💼 LinkedIn:** <a href="https://www.linkedin.com/in/arundhathi-r-710678324"><strong>Arundhathi R</strong></a>
+**💼 LinkedIn:** <a href="https://www.linkedin.com/in/arundhathi-r-710678324"><strong>Arundhathi</strong></a>
 
 Let's connect on LinkedIn to explore opportunities and share insights.
 
@@ -136,17 +136,7 @@ Let's connect on LinkedIn to explore opportunities and share insights.
 
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=r-arundhathi&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top languages"/>
 
-<br>
-
-<img src="https://github-readme-stats.shion.dev/api?username=r-arundhathi&show_icons=true&theme=vue-dark&hide_border=false&count_private=true" alt="GitHub stats"/>
-
 <br><br>
-
-## 🐍 CONTRIBUTION SNAKE
-
-<img src="https://raw.githubusercontent.com/r-arundhathi/r-arundhathi/snake-output/snake.svg" alt="Snake animation"/>
-
-<br>
 
 ## 🤝 LET'S CONNECT
 
