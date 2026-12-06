@@ -8,7 +8,7 @@
 <tr>
 <td width="35%" align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="Developer coding on laptop"/>
+<img src="https://miro.medium.com/1*vBi4Ycgdn5t3lu2SvQXuog.gif" width="260" alt="Girl coding on laptop"/>
 
 </td>
 
